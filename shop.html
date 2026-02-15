@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Tenis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda de Tenis de Alta Calidad</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <button onclick="toggleCart()">🛒</button>
+        </div>
+    </header>
+    
+    <main>
+     <!-- 1 PAR -->
+<section class="product-list">
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel1')">
+          <img src="./assets/img/pares/1.jfif" alt="Vans Old Skool" class="main-image">
+          <div class="carousel-images" id="carousel1" style="display: none;">
+              <img src="./assets/img/pares/5.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/2.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/3.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Tenis Converse Chuck Taylor All Star</h3>
+      <p>$1,200.00</p>
+      <label for="size1">Talla:</label>
+      <select id="size1">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity1">
+      <button onclick="addToCart('Tenis Converse Chuck Taylor All Star', 1200, document.getElementById('quantity1').value, document.getElementById('size1').value)">Agregar al carrito</button>
+  </div>
+  <!-- 2 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel2')">
+          <img src="./assets/img/pares/2.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel2" style="display: none;">
+              <img src="./assets/img/pares/2.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/3.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/4.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Tenis Converse Chuck Taylor All Star Plataforma</h3>
+      <p>$1,999.00</p>
+      <label for="size2">Talla:</label>
+      <select id="size2">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity2">
+      <button onclick="addToCart('Tenis Converse Chuck Taylor All Star Plataforma', 1999, document.getElementById('quantity2').value, document.getElementById('size2').value)">Agregar al carrito</button>
+  </div>
+  <!-- 3 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel3')">
+          <img src="./assets/img/pares/3.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel3" style="display: none;">
+              <img src="./assets/img/pares/3.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/4.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/5.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Converse High Parte Superior Tenis</h3>
+      <p>$1,799.00</p>
+      <label for="size3">Talla:</label>
+      <select id="size3">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity3">
+      <button onclick="addToCart('Converse High Parte Superior Tenis', 1799, document.getElementById('quantity3').value, document.getElementById('size3').value)">Agregar al carrito</button>
+  </div>
+  <!-- 4 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel4')">
+          <img src="./assets/img/pares/4.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel4" style="display: none;">
+              <img src="./assets/img/pares/4.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/5.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/6.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Chuck Taylor All Star Eva Lift Infantil</h3>
+      <p>$1,989.00</p>
+      <label for="size4">Talla:</label>
+      <select id="size4">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity4">
+      <button onclick="addToCart('Chuck Taylor All Star Eva Lift Infantil', 1989, document.getElementById('quantity4').value, document.getElementById('size4').value)">Agregar al carrito</button>
+  </div>
+  <!-- 5 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel5')">
+          <img src="./assets/img/pares/5.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel5" style="display: none;">
+              <img src="./assets/img/pares/5.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/6.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/7.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Converse de Plataforma Chuck 70 Plus</h3>
+      <p>$2,999.00</p>
+      <label for="size5">Talla:</label>
+      <select id="size5">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity5">
+      <button onclick="addToCart('Converse de Plataforma Chuck 70 Plus', 2999, document.getElementById('quantity5').value, document.getElementById('size5').value)">Agregar al carrito</button>
+  </div>
+  <!-- 6 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel6')">
+          <img src="./assets/img/pares/6.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel6" style="display: none;">
+              <img src="./assets/img/pares/6.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/7.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/8.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Converse Cta Ultra Mid</h3>
+      <p>$2,099.00</p>
+      <label for="size6">Talla:</label>
+      <select id="size6">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity6">
+      <button onclick="addToCart('Converse Cta Ultra Mid', 2099, document.getElementById('quantity6').value, document.getElementById('size6').value)">Agregar al carrito</button>
+  </div>
+  <!-- 7 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel7')">
+          <img src="./assets/img/pares/7.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel7" style="display: none;">
+              <img src="./assets/img/pares/7.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/8.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/9.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Tenis Converse x Stüssy Chuck 70s</h3>
+      <p>$2,299.00</p>
+      <label for="size7">Talla:</label>
+      <select id="size7">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity7">
+      <button onclick="addToCart('Tenis Converse x Stüssy Chuck 70s', 2299, document.getElementById('quantity7').value, document.getElementById('size7').value)">Agregar al carrito</button>
+  </div>
+  <!-- 8 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel8')">
+          <img src="./assets/img/pares/8.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel8" style="display: none;">
+              <img src="./assets/img/pares/8.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/9.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/10.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Taylor en Plataforma de Lona</h3>
+      <p>$1,849.00</p>
+      <label for="size8">Talla:</label>
+      <select id="size8">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity8">
+      <button onclick="addToCart('Taylor en Plataforma de Lona', 1849, document.getElementById('quantity8').value, document.getElementById('size8').value)">Agregar al carrito</button>
+  </div>
+  <!-- 9 PAR -->
+  <div class="product">
+      <div class="carousel" onclick="showCarousel('carousel9')">
+          <img src="./assets/img/pares/9.jfif" alt="Adidas Stan Smith" class="main-image">
+          <div class="carousel-images" id="carousel9" style="display: none;">
+              <img src="./assets/img/pares/9.jfif" alt="Imagen 1">
+              <img src="./assets/img/pares/10.jfif" alt="Imagen 2">
+              <img src="./assets/img/pares/11.jfif" alt="Imagen 3">
+          </div>
+      </div>
+      <h3>Converse Chuck Taylor All Star x Hello Kitty Blanco</h3>
+      <p>$4,999.00</p>
+      <label for="size9">Talla:</label>
+      <select id="size9">
+          <option value="25">25</option>
+          <option value="26">26</option>
+          <option value="27">27</option>
+          <option value="28">28</option>
+      </select>
+      <input type="number" min="1" value="1" id="quantity9">
+      <button onclick="addToCart('Converse Chuck Taylor All Star x Hello Kitty Blanco', 4999, document.getElementById('quantity9').value, document.getElementById('size9').value)">Agregar al carrito</button>
+  </div>
+</section>
+
+<script>
+  function showCarousel(id) {
+      var carousel = document.getElementById(id);
+      if (carousel.style.display === "none") {
+          carousel.style.display = "block";
+      } else {
+          carousel.style.display = "none";
+      }
+  }
+  </script>
+
+            <!-- Agrega más productos según sea necesario -->
+        </section>
+
+        <section class="cart" id="cart" style="display: none;">
+            <h2>Carrito de Compras</h2>
+            <ul id="cart-items" class="cart-items"></ul>
+            <p id="total-price" class="total-price">Total: $0.00</p>
+            <button onclick="checkout()" class="checkout-button">Proceder al pago</button>
+        </section>
+      
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
